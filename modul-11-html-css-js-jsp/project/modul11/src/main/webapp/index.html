@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Modul 11 - HTML, CSS, JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- 1. HEADING -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h6>Heading 6</h6>
+
+    <hr>
+
+    <!-- 2. HYPERLINK -->
+    <h2>Hyperlink</h2>
+
+    <a href="https://www.google.co.id" target="_blank">
+        Visit Google
+    </a>
+
+    <hr>
+
+    <!-- 3. TABLE -->
+    <h2>Tabel HTML</h2>
+
+    <table width="80%" border="1">
+        <tr>
+            <th colspan="3">Data Praktikan</th>
+        </tr>
+
+        <tr>
+            <th>Nama Lengkap</th>
+            <th>Kota Kelahiran</th>
+            <th>Age</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Indy</td>
+            <td>Purwokerto</td>
+            <td>20</td>
+        </tr>
+
+        <tr>
+            <td colspan="2">Mahasiswa Data Science</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- 4. IMAGE -->
+    <h2>Image HTML</h2>
+
+    <img src="images/gambar.jpeg" width="300" alt="Foto Praktikum">
+
+    <hr>
+
+    <!-- 5. AUDIO -->
+    <h2>Audio HTML</h2>
+
+    <audio controls>
+        <source src="audio/lagu.mp3" type="audio/mpeg">
+    </audio>
+
+<hr>
+
+
+    <!-- 6. VIDEO -->
+<h2>Video HTML</h2>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/a1vHjBy85TU?si=Z-rqjRKLMpRABZYL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<hr>
+
+    <hr>
+
+    <!-- 7. FORM -->
+    <h1>Formulir Pendaftaran Praktikan</h1>
+
+    <form action="#" method="POST">
+
+        <!-- Nama -->
+        <div class="form-group">
+            <label for="nama_id">Nama:</label>
+
+            <input
+                type="text"
+                name="nama_input"
+                id="nama_id"
+                placeholder="Input Nama"
+                value="Praktikan"
+                readonly>
+        </div>
+
+        <!-- Username -->
+        <div class="form-group">
+            <label for="uname_id">Username:</label>
+
+            <input
+                type="text"
+                name="uname_input"
+                id="uname_id"
+                placeholder="Input Username"
+                value="Praktikum"
+                disabled>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+            <label for="password_id">Password:</label>
+
+            <input
+                type="password"
+                name="password_input"
+                id="password_id"
+                placeholder="Input Password">
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+            <label for="email_id">Email:</label>
+
+            <input
+                type="email"
+                name="email_input"
+                id="email_id"
+                placeholder="Input Email">
+        </div>
+
+        <!-- Radio Button -->
+        <fieldset>
+            <legend>Jenis Kelamin</legend>
+
+            <div>
+                <input
+                    type="radio"
+                    name="jk_input"
+                    id="pria"
+                    value="Pria">
+
+                <label for="pria">Pria</label>
+            </div>
+
+            <div>
+                <input
+                    type="radio"
+                    name="jk_input"
+                    id="wanita"
+                    value="Wanita">
+
+                <label for="wanita">Wanita</label>
+            </div>
+        </fieldset>
+
+        <!-- Checkbox -->
+        <fieldset>
+            <legend>Hobi</legend>
+
+            <div>
+                <input
+                    type="checkbox"
+                    name="hobi_input"
+                    id="renang"
+                    value="Renang">
+
+                <label for="renang">Renang</label>
+            </div>
+
+            <div>
+                <input
+                    type="checkbox"
+                    name="hobi_input"
+                    id="bersepeda"
+                    value="Bersepeda">
+
+                <label for="bersepeda">Bersepeda</label>
+            </div>
+
+            <div>
+                <input
+                    type="checkbox"
+                    name="hobi_input"
+                    id="memancing"
+                    value="Memancing">
+
+                <label for="memancing">Memancing</label>
+            </div>
+        </fieldset>
+
+        <!-- Select -->
+        <div class="form-group">
+            <label for="jp_id">Jenjang Pendidikan:</label>
+
+            <select name="jp_input" id="jp_id">
+                <option value="" selected>------Pilih------</option>
+                <option value="D3">Tamat D3</option>
+                <option value="S1">Tamat S1</option>
+                <option value="S2">Tamat S2</option>
+                <option value="S3">Tamat S3</option>
+            </select>
+        </div>
+
+        <!-- Textarea -->
+        <div class="form-group">
+            <label for="kritik_saran">Kritik & Saran:</label>
+
+            <textarea
+                id="kritik_saran"
+                name="kritik_saran"
+                rows="5"></textarea>
+        </div>
+
+        <!-- Button -->
+        <div class="form-actions">
+
+            <button type="reset" class="btn-cancel">
+                Cancel
+            </button>
+
+            <button type="submit" class="btn-submit">
+                Submit
+            </button>
+
+        </div>
+
+    </form>
+
+    <hr>
+
+    <!-- 8. CONTOH SELECTOR CSS -->
+    <h2>Contoh Selector CSS</h2>
+
+    <p>
+        Ini contoh selector menggunakan elemen HTML.
+    </p>
+
+    <p id="para1">
+        Ini contoh selector menggunakan ID.
+    </p>
+
+    <p class="center">
+        Ini contoh selector menggunakan Class.
+    </p>
+
+    <p class="example">
+        Ini contoh penggunaan Font Properties.
+    </p>
+
+    <hr>
+
+    <!-- 9. LIST PROPERTIES -->
+    <h2>List Properties</h2>
+
+    <h3>Unordered List</h3>
+
+    <ul class="listsatu">
+        <li>Data Science</li>
+        <li>Programming</li>
+        <li>Database</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+
+    <ol class="listdua">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <hr>
+
+    <!-- 10. SPAN DAN DIV -->
+    <h2>Span dan Div</h2>
+
+    <div class="section1">
+
+        <p>
+            Contoh penggunaan elemen
+
+            <span class="mark">
+                Span dan Div
+            </span>
+
+            pada HTML.
+        </p>
+
+    </div>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

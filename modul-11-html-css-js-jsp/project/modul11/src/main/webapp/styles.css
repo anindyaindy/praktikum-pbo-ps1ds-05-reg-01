@@ -1,0 +1,212 @@
+
+/* =====================================
+   1. COLORS
+   ===================================== */
+
+body {
+    background-color: hsl(30, 45%, 93%);
+    color: #594536;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+
+/* =====================================
+   2. SELECTOR DENGAN ELEMEN HTML
+   ===================================== */
+
+p {
+    text-align: center;
+    color: #8B6652;
+}
+
+
+/* =====================================
+   3. SELECTOR DENGAN ID
+   ===================================== */
+
+#para1 {
+    text-align: center;
+    color: #A58B70;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   4. SELECTOR DENGAN CLASS
+   ===================================== */
+
+p.center {
+    text-align: center;
+    color: #A3A58A;
+}
+
+
+/* =====================================
+   5. FONT PROPERTIES
+   ===================================== */
+
+p.example {
+    font-family: Arial;
+    font-size: 20px;
+    color: #594536;
+    font-style: italic;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   6. ALIGNMENT OF TEXT
+   ===================================== */
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: left;
+}
+
+h3 {
+    text-align: right;
+}
+
+
+/* =====================================
+   7. LIST PROPERTIES
+   ===================================== */
+
+ul.listsatu {
+    background-color: #E8D8C7;
+    margin: 10px 5px 10px 5px;
+    list-style-type: lower-alpha;
+    list-style-position: inside;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+ol.listdua {
+    background-color: #E5E6D9;
+    list-style-type: lower-roman;
+    padding: 15px 15px 15px 25px;
+    list-style-position: inside;
+    border-radius: 10px;
+}
+
+
+/* =====================================
+   8. SPAN DAN DIV
+   ===================================== */
+
+.section1 {
+    background-color: #E8D8C7;
+    padding: 10px 5px 10px 5px;
+    border-radius: 10px;
+}
+
+.mark {
+    background-color: #A3A58A;
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+/* =====================================
+   9. TAMBAHAN TAMPILAN HTML
+   ===================================== */
+
+/* Garis pembatas */
+hr {
+    border: none;
+    border-top: 1px solid #D8C5B3;
+    margin: 25px 0;
+}
+
+/* Tabel */
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background-color: #FFFCF8;
+}
+
+th, td {
+    border: 1px solid #D8C5B3;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #E8D8C7;
+}
+
+/* Gambar */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Video */
+iframe {
+    max-width: 100%;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Form */
+form {
+    background-color: #FFFCF8;
+    padding: 25px;
+    border: 1px solid #D8C5B3;
+    border-radius: 12px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    margin-right: 8px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #D8C5B3;
+    border-radius: 6px;
+}
+
+fieldset {
+    border: 1px solid #D8C5B3;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+.form-actions {
+    margin-top: 20px;
+}
+
+.btn-cancel,
+.btn-submit {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background-color: #E5E6D9;
+    color: #594536;
+}
+
+.btn-submit {
+    background-color: #8B6652;
+    color: white;
+}

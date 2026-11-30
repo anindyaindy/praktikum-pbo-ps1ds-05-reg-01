@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* 1. Judul utama rata tengah */
+h1 {
+    text-align: center;
+}
+
+/* 2. Tabel rapi */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background-color: #8b5e3c;
+    color: white;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* 3. Baris model terbaik (selector ID = menyasar satu elemen) */
+#baris-terbaik {
+    background-color: #d9f2d0;
+    font-weight: bold;
+}
+
+/* 4. Kata "terbaik" (span = inline, tidak memecah baris) */
+.terbaik {
+    background-color: yellow;
+    font-style: italic;
+}
+
+/* 5. Form dalam kotak abu-abu muda */
+.form-cari {
+    background-color: #f0f0f0;
+    padding: 20px;
+    margin: 24px 0;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+fieldset {
+    margin-bottom: 12px;
+}
+
+.form-actions button {
+    padding: 8px 16px;
+    cursor: pointer;
+}

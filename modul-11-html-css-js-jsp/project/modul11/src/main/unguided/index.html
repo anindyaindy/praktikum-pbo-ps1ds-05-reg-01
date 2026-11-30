@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Eksperimen Model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- JUDUL -->
+    <h1>Hasil Eksperimen Model</h1>
+    <h2>Perbandingan Model Klasifikasi</h2>
+    <p>Berikut merupakan hasil evaluasi dari tiga model klasifikasi yang telah diuji.</p>
+
+    <!-- TABEL -->
+    <h2>Data Hasil Evaluasi</h2>
+
+    <table>
+        <tr>
+            <th rowspan="2">Model</th>
+            <th colspan="3">Metrik Evaluasi (%)</th>
+        </tr>
+        <tr>
+            <th>Akurasi</th>
+            <th>Presisi</th>
+            <th>Recall</th>
+        </tr>
+        <tr>
+            <td>Logistic Regression</td>
+            <td>82</td>
+            <td>80</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>Decision Tree</td>
+            <td>85</td>
+            <td>83</td>
+            <td>84</td>
+        </tr>
+        <tr id="baris-terbaik">
+            <td>Random Forest</td>
+            <td>91</td>
+            <td>90</td>
+            <td>89</td>
+        </tr>
+    </table>
+
+    <!-- KESIMPULAN -->
+    <h2>Kesimpulan</h2>
+    <ul>
+        <li>Random Forest merupakan model <span class="terbaik">terbaik</span> dengan akurasi sebesar 91%.</li>
+        <li>Logistic Regression memiliki nilai recall terendah, yaitu 78%.</li>
+    </ul>
+
+    <p>
+        Dokumentasi:
+        <a href="https://scikit-learn.org" target="_blank">Scikit-learn</a>
+    </p>
+
+    <!-- FORM -->
+    <form action="#" method="POST" class="form-cari">
+        <h2>Cari Model</h2>
+
+        <div class="form-group">
+            <label for="nama_id">Nama Model:</label>
+            <input type="text" name="nama_input" id="nama_id" placeholder="Masukkan nama model">
+        </div>
+
+        <fieldset>
+            <legend>Pilih Metrik:</legend>
+
+            <div>
+                <input type="radio" name="metrik_input" id="akurasi_id" value="Akurasi">
+                <label for="akurasi_id">Akurasi</label>
+            </div>
+            <div>
+                <input type="radio" name="metrik_input" id="presisi_id" value="Presisi">
+                <label for="presisi_id">Presisi</label>
+            </div>
+            <div>
+                <input type="radio" name="metrik_input" id="recall_id" value="Recall">
+                <label for="recall_id">Recall</label>
+            </div>
+        </fieldset>
+
+        <div class="form-group">
+            <label for="jenis_id">Jenis Data:</label>
+            <select name="jenis_input" id="jenis_id">
+                <option value="Training">Training</option>
+                <option value="Validasi">Validasi</option>
+                <option value="Testing" selected>Testing</option>
+            </select>
+        </div>
+
+        <div class="form-actions">
+            <button type="reset">Reset</button>
+            <button type="submit">Cari Model</button>
+        </div>
+    </form>
+
+    <!-- HASIL JAVASCRIPT -->
+    <h2>Hasil Perhitungan JavaScript</h2>
+    <p id="rata-akurasi"></p>
+    <p id="model-terbaik"></p>
+
+    <script>
+        // 1. Array akurasi ketiga model
+        const akurasi = [82, 85, 91];
+
+        // 2. Fungsi hitung rata-rata (memakai perulangan)
+        function hitungRataRata(data) {
+            let total = 0;
+            for (let i = 0; i < data.length; i++) {
+                total += data[i];
+            }
+            return total / data.length;
+        }
+
+        // 3. Tampilkan rata-rata pada halaman
+        const rata = hitungRataRata(akurasi);
+        document.getElementById("rata-akurasi").textContent =
+            "Rata-rata akurasi: " + Math.round(rata) + "%";
+
+        // 4. Objek model terbaik, tampilkan nama modelnya
+        const modelTerbaik = {
+            nama: "Random Forest",
+            akurasi: 91
+        };
+        document.getElementById("model-terbaik").textContent =
+            "Model terbaik: " + modelTerbaik.nama + " dengan akurasi " + modelTerbaik.akurasi + "%";
+    </script>
+
+</body>
+
+</html>
