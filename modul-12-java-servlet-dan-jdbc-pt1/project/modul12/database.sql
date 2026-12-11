@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS test CHARACTER SET utf8mb4;
+USE test;
+
+CREATE TABLE IF NOT EXISTS barang (
+    id_barang INT NOT NULL AUTO_INCREMENT,
+    nama VARCHAR(20) NOT NULL,
+    PRIMARY KEY (id_barang)
+);
