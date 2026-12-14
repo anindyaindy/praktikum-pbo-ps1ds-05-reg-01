@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS test CHARACTER SET utf8mb4;
+USE test;
+
+CREATE TABLE IF NOT EXISTS barang (
+    id_barang INT NOT NULL AUTO_INCREMENT,
+    nama VARCHAR(20) NOT NULL,
+    PRIMARY KEY (id_barang)
+);
+
+CREATE TABLE IF NOT EXISTS eksperimen (
+    id INT(5) NOT NULL AUTO_INCREMENT,
+    nama_model VARCHAR(50) NOT NULL,
+    algoritma VARCHAR(30) NOT NULL,
+    akurasi DOUBLE NOT NULL,
+    PRIMARY KEY (id)
+);
